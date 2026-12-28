@@ -209,6 +209,8 @@ Production-ready open source models for GUI automation.
 
 - [VisualWebArena](https://jykoh.com/vwa) - Multimodal web agent benchmark.
 
+- [SkyBench](https://0xtigerclaw.github.io/skybench/) - Tests whether agents fill applications from fictional CVs and leave unsupported fields blank. · [Code](https://github.com/0xtigerclaw/skybench)
+
 - [Mind2Web](https://osu-nlp-group.github.io/Mind2Web/) - Large-scale web agent dataset.
 
 - [ScreenSpot](https://github.com/njucckevin/SeeClick#screenspot) - GUI grounding benchmark across platforms. · [Pro Version](https://github.com/likaixin2000/ScreenSpot-Pro-GUI-Grounding)
