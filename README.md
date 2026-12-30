@@ -125,6 +125,8 @@ Production-ready open source models for GUI automation.
 
 ### Modeling & Architecture
 
+- [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286) - Remembers a job alert and finds the matching report after rows move. *2026* · [Code](https://huggingface.co/sungguk/TickCUA-0.2M)
+
 - **[EvoCUA: Evolving Computer Use Agents via Learning from Scalable Synthetic Experience](https://arxiv.org/abs/2601.15876)** - Self-improving CUA through synthetic data generation and iterative RL. 56.7% on OSWorld. *Fudan et al., 2025*
 
 - **[UI-TARS: Pioneering Automated GUI Interaction with Native Agents](https://arxiv.org/abs/2501.12326)** - Native GUI agent with System-2 reasoning. State-of-the-art on 10+ benchmarks. *Alibaba, 2025*
